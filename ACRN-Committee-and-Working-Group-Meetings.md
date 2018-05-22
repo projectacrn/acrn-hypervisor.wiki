@@ -3,9 +3,9 @@ Committees and Working Groups provide technical leadership and direction for Pro
 ## Technical Community Meetings
 The Technical Steering Committee (TSC) serves as the highest technical decision body for the project, with members chosen from involved project maintainers. This committee sets the technical direction for the project, defines milestone release features, and coordinates cross-community collaboration.  
 
-We're still in the early stages of forming this TSC, so instead we invite you to weekly "Technical Community" meetings where we'll meet community members, talk about the ACRN project.  As we explore community interest and involvement,  we'll (re)schedule a series of meetings at a time convenient to most attendees:
+We're still in the early stages of forming this TSC, so instead we invite you to weekly "Technical Community" meetings where we'll meet community members and talk about the ACRN project and plans.  As we explore community interest and involvement opportunities,  we'll (re)schedule a series of meetings at a time convenient to most attendees:
 
-* Meets every Wednesday, Starting May 30, 2018: 9PM-10PM (Beijing, Shangahi)
+* Meets every Wednesday, Starting May 30, 2018: 9PM-10PM (Beijing, Shanghai)
 * Chairperson: Hongbo Wang (Intel)
 * Online conference link:   https://zoom.us/j/880368975
 * Online conference phone (Meeting ID: 880-368-975):
