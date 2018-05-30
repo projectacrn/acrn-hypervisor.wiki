@@ -15,4 +15,4 @@ We're still in the early stages of forming this TSC, so instead we invite you to
   - **China**: +86 010 87833177  or 400 669 9381 (Toll Free)
   - **Germany**: +49 (0) 30 3080 6188  or +49 800 724 3138 (Toll Free)
   - [Additional international phone numbers](https://zoom.us/u/FIKuliDv)
-* Meeting notes: [ACRN-TCM-Meeting-Minutes]
+* Meeting notes: [[ACRN-TCM-Meeting-Minutes]]
