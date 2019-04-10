@@ -1,4 +1,4 @@
-If allowed by the submitter, their PR can be pulled locally, edited, and force-pushed back to directly update a PR instead of leaving comments for the submitter to fix and submit an updated PR.
+If allowed by the submitter, their PR can be pulled locally, edited, and force-pushed back to directly update a PR instead of leaving comments for the submitter to fix and submit an updated PR.  See the GitHub documentation about [Allowing changes to a pull request branch created from a fork](https://help.github.com/en/articles/allowing-changes-to-a-pull-request-branch-created-from-a-fork) for more information.
 
 Start by fetching the submitter's branch locally (use the upstream PR to find the submitter's repo and branch):
 
