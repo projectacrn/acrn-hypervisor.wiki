@@ -1,1 +1,0 @@
-A Yocto/Linux open-source developer has a project that uses Yocto-based Linux as the Service OS (SOS) and User OS (UOS). More information is available on his main project page: [meta-acrn repository](https://github.com/liuming50/meta-acrn-manifest).
