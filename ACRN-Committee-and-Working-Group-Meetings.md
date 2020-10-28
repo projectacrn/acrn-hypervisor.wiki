@@ -17,3 +17,19 @@ We're still in the early stages of forming this TSC, so instead we invite you to
   - **Germany**: +49 (0) 30 3080 6188  or +49 800 724 3138 (Toll Free)
   - [Additional international phone numbers](https://zoom.us/u/FIKuliDv)
 * Meeting notes: [[ACRN-TCM-Meeting-Minutes]]
+
+Agenda and Archives:
+WW	Topic	                                       Presenter	Date
+WW45	ACRN PTCM introduction	                       Wang Qian	11/4/2020
+WW46	ACRN PCI based vUART introduction	       Tao Yuhong	11/11/2020
+WW48	GPIO/ISI pass through Introduction	       Mao Junjie	11/25/2020
+WW50	MBA/Device Post Interrupt introduction	       Sainath		12/9/2020
+WW52	ACRN Functional Safety Certification Introduction	Mao Junjie	12/23/2020
+
+Archives:
+WW28	Inter-VM communication Introduction (DM land)	Liu, Yuan1	7/8/2020 
+WW30	PTM virtualization Introduction	                Wang, Qian	7/22/2020 
+WW32	TSN pass through Introduction	                Wu, Binbin	8/5/2020
+WW34	Safety VM introduction	                        Mao Junjie	8/19/2020
+WW36	TCC feature introduction-split lock	 Li Fei/Tao Yuhong	9/2/2020
+WW38	Inter-VM communication Introduction (DM land)	Liu, Yuan1	9/16/2020
