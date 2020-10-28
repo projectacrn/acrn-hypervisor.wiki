@@ -25,7 +25,7 @@ Agenda and Archives:
 * WW50	'MBA/Device Post Interrupt introduction'       Sainath		12/9/2020
 * WW52	'ACRN Functional Safety Certification Introduction'	Mao Junjie	12/23/2020
 
-Archives: [Presentation and Video Records](https://drive.google.com/drive/u/2/folders/1_XTGu6re3BOQAjtPx636Mz1T5lOy2UWC)
+Archives: [Presentation and Video](https://drive.google.com/drive/u/2/folders/1_XTGu6re3BOQAjtPx636Mz1T5lOy2UWC)
 * WW28	'Inter-VM communication Introduction (DM land)'	Liu, Yuan1	7/8/2020 
 * WW30	'PTM virtualization Introduction'               Wang, Qian	7/22/2020 
 * WW32	'TSN pass through Introduction'	                Wu, Binbin	8/5/2020
