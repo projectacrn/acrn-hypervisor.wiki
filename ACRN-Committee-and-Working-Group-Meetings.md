@@ -3,10 +3,10 @@ Committees and Working Groups provide technical leadership and direction for Pro
 ## Technical Community Meetings
 The Technical Steering Committee (TSC) serves as the highest technical decision body for the project, with members chosen from involved project maintainers. This committee sets the technical direction for the project, defines milestone release features, and coordinates cross-community collaboration.  
 
-We're still in the early stages of forming this TSC, so instead we invite you to attend a weekly "Technical Community" meeting where we'll meet community members and talk about the ACRN project and plans.  As we explore community interest and involvement opportunities,  we'll (re)schedule these meetings at a time convenient to most attendees:
+We're still in the early stages of forming this TSC, so instead we invite you to attend a monthly "Technical Community" meeting where we'll meet community members and talk about the ACRN project and plans.  As we explore community interest and involvement opportunities,  we'll (re)schedule these meetings at a time convenient to most attendees:
 
-* Meets every Wednesday: 4PM-5PM (China-Shanghai)
-* Chairperson: Hongbo Wang, [hongbo.wang@intel.com](mailto:hongbo.wang@intel.com) (Intel)
+* Meets every 3rd Wednesday: 4PM-5PM (China-Shanghai)
+* Chairperson: Terry ZOU, [terry.zou@intel.com](mailto:terry.zou@intel.com) (Intel)
 * Online conference link:  https://zoom.com.cn/j/320664063
 * Outlook meeting: [[.ics meeting invite | TCM_Minutes/ACRN-TCM-Weekly.ics]]
 * Zoom Meeting ID: **320 664 063**
@@ -19,8 +19,8 @@ We're still in the early stages of forming this TSC, so instead we invite you to
 * Meeting notes: [[ACRN-TCM-Meeting-Minutes]]
 
 Agenda and Archives:
-* WW48	'GPIO/ISI pass through Introduction'	       Mao Junjie	11/25/2020
-* WW52	'ACRN PCI based vUART introduction'	       Tao Yuhong	12/23/2020
+* WW04	'ACRN PCI based vUART introduction'	       Tao Yuhong	1/20/2021
+* WW12	'ACRN PTCM Introduction'	       Wang Yu / Huang Yonghua	3/17/2021
 
 Archives: [Presentation and Video](https://drive.google.com/drive/u/2/folders/1_XTGu6re3BOQAjtPx636Mz1T5lOy2UWC)
 * WW28	'Inter-VM communication Introduction (DM land)'	Liu, Yuan1	7/8/2020 
@@ -29,3 +29,4 @@ Archives: [Presentation and Video](https://drive.google.com/drive/u/2/folders/1_
 * WW34	'Safety VM introduction'                        Mao Junjie	8/19/2020
 * WW36	'TCC feature introduction-split lock'	 Li Fei/Tao Yuhong	9/2/2020
 * WW38	'Inter-VM communication Introduction (DM land)'	Liu, Yuan1	9/16/2020
+* WW48	'GPIO/ISI pass through Introduction'	       Mao Junjie	11/25/2020
