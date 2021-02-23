@@ -12,6 +12,8 @@ There are some key themes actively pursued at present:
 
 Other areas that are of interest (some captured via the mailing list) include:
 * Increase number of VMs supported by ACRN
+* Support for `initramfs`
 * Support for new processor families (e.g. Xeon) and architectures (e.g. ARM)
+* Support for PCI Serial Port card
 * Support for USB Serial Port
 * Best off-the-shelf HW for ACRN
