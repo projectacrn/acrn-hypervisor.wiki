@@ -27,6 +27,6 @@ You have seen a topic you are interested in, or you have a different idea... so 
 * If your idea isn't one in the table above, start by adding it (by editing this wiki page), and put your name against it.
 * Bring this up to the [ACRN Users mailing list](https://lists.projectacrn.org/g/acrn-users).
 * Depending on the complexity of the feature, it may be a good idea to create a wiki page for it where you can put all you thoughts, architectural diagrams, etc.
-* Start getting familiar too with the [ACRN Developer Guidelines](https://projectacrn.github.io/latest/developer-guides/contribute_guidelines.html)
+* Start getting familiar with the [ACRN Developer Guidelines](https://projectacrn.github.io/latest/developer-guides/contribute_guidelines.html)
 
 (To Be Continued) 
