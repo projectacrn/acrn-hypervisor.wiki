@@ -11,9 +11,21 @@ There are some key themes actively pursued at present:
 4. Code clean-up and modularization
 
 Other areas that are of interest (some captured via the mailing list) include:
-* Increase number of VMs supported by ACRN
-* Support for `initramfs`
-* Support for new processor families (e.g. Xeon) and architectures (e.g. ARM)
-* Support for PCI Serial Port card
-* Support for USB Serial Port
-* Best off-the-shelf HW for ACRN
+| Idea | Owner | Notes |
+| --- | --- | --- |
+| Increase number of VMs supported by ACRN | | |
+| Support for `initramfs` | | |
+| Support for new architectures (e.g. ARM) | | |
+| Support for new Intel processor families (e.g. Xeon) | | |
+| Support for PCI Serial Port card | | |
+| Support for USB Serial Port | | Likely not a good idea as it would mean adding a USB stack to the hypervisor which would impact the total LOC |
+| Decision tree for selecting a HW platform | | |
+
+# What's next
+You have seen a topic you are interested in, or you have a different idea... so you wonder: what do I do now?
+
+* If your idea isn't one in the table above, start by adding it (by editing this wiki page), and put your name against it.
+* Bring this up to the [ACRN Users mailing list](https://lists.projectacrn.org/g/acrn-users).
+* Depending on the complexity of the feature, it may be a good idea to create a wiki page for it where you can put all you thoughts, architectural diagrams, etc.
+* Start getting familiar too with the [ACRN Developer Guidelines](https://projectacrn.github.io/latest/developer-guides/contribute_guidelines.html)
+(To Be Continued) 
