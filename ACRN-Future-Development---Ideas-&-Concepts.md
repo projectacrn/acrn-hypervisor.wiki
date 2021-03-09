@@ -17,6 +17,7 @@ Other areas that are of interest (some captured via the mailing list) include:
 | Support for `initramfs` | | |
 | Support for new architectures (e.g. ARM) | | |
 | Support for new Intel processor families (e.g. Xeon) | | |
+| Enhance Build infrastructure | | |
 | Support for PCI Serial Port card | | |
 | Support for USB Serial Port | | Likely not a good idea as it would mean adding a USB stack to the hypervisor which would impact the total LOC |
 | Decision tree for selecting a HW platform | | |
