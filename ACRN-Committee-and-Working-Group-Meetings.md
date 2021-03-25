@@ -20,7 +20,7 @@ We're still in the early stages of forming this TSC, so instead we invite you to
 
 Agenda and Archives:
 * WW04	'ACRN PCI based vUART introduction'	       Tao Yuhong	1/20/2021
-* WW12	'ACRN PTCM Introduction'	       Wang Yu / Huang Yonghua	3/17/2021
+* WW13	'ACRN Real Time Enhancement Introduction'      Huang Yonghua	3/24/2021
 
 Archives: [Presentation and Video](https://drive.google.com/drive/u/2/folders/1_XTGu6re3BOQAjtPx636Mz1T5lOy2UWC)
 * WW28	'Inter-VM communication Introduction (DM land)'	Liu, Yuan1	7/8/2020 
