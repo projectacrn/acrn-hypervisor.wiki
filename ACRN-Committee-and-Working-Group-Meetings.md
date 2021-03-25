@@ -8,7 +8,7 @@ We're still in the early stages of forming this TSC, so instead we invite you to
 * Meets every 3rd Wednesday: 4PM-5PM (China-Shanghai)
 * Chairperson: Terry ZOU, [terry.zou@intel.com](mailto:terry.zou@intel.com) (Intel)
 * Online conference link:  https://zoom.com.cn/j/320664063
-* Outlook meeting: [[.ics meeting invite | TCM_Minutes/ACRN-TCM-Weekly.ics]]
+* Outlook meeting: [[.ics meeting invite | TCM_Minutes/ACRN-TCM-Monthly.ics]]
 * Zoom Meeting ID: **320 664 063**
 * Online conference phone:
   - **US**: +1 669 900 6833  or +1 646 558 8656  
