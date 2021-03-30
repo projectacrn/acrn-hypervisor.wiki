@@ -29,7 +29,12 @@ cp -r ~/acrn-master/* .
 # you could do a "make html" here to verify CI doc build will work...
 
 git add .
+git status 
+# verify all staged files are added (from the /doc and /misc directories)
+
 git commit -s
+# in the commit message add "Tracked-On: #5692" to allow the .xsd file changes to get through CI checks
+
 git push origin update-docs-2.4
 ``` 
 
