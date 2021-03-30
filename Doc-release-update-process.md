@@ -38,4 +38,4 @@ git commit -s
 git push origin update-docs-2.4
 ``` 
 
-From here, head over to https://github.com/projectacrn/acrn-hypervisor and create a PR, changing the base to be the ``release_2.4`` branch (not master).  You should see just the changed documents listed as changed files, and there should be no merge conflicts.  Wait for the CI system to pass.
+From here, head over to https://github.com/projectacrn/acrn-hypervisor and create a PR, changing the base to be the ``release_2.4`` branch (not master).  You should see just the changed documents listed as changed files, and there should be no merge conflicts.  Submit the PR and wait for the CI system to pass before merging.
