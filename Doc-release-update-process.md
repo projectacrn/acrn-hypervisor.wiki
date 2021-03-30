@@ -26,7 +26,7 @@ git checkout upstream/release_2.4
 git checkout -b update-docs-2.4
 cp -r ~/acrn-master/* .
 
-# you could do a "make html" here to verify CI doc build will work...
+# do a "make html" here to verify CI doc build will work...
 
 git add .
 git status 
