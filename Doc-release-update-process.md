@@ -27,7 +27,7 @@ cp --parents */*.rst ~/acrn-master/misc
 cp --parents */*/*.rst ~/acrn-master/misc
 cp --parents */*/*/*.rst ~/acrn-master/misc
 # until the copy fails, then get the schema files that contain configuration option documentation
-cp --parents config-tools/schema/*.xsd ~/acrn-master/misc
+cp --parents config_tools/schema/*.xsd ~/acrn-master/misc
 
 cd ..
 
