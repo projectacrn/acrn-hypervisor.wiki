@@ -38,8 +38,14 @@ git checkout -b update-docs-2.4
 # and copy all the master working directory doc contents over the release candidate contents
 cp -r ~/acrn-master/* .
 
-# do a "make html" here to verify CI doc build will work...  doesn't hurt
+# do a "make html" here to verify CI doc build will work... and we can publish these as the 2.4 release docs
+cd doc
+make clean
+make DOC_TAG=release RELEASE=2.4 html 
+make DOC_TAG=release RELEASE=2.4 publish
 
+# add changed staged files, commit, and do the PR
+cd ..
 git add .
 git status 
 # verify all staged files are added (from the /doc and /misc directories)
@@ -51,3 +57,24 @@ git push origin update-docs-2.4
 ``` 
 
 From here, head over to https://github.com/projectacrn/acrn-hypervisor and create a PR, changing the base to be the ``release_2.4`` branch (not master).  You should see only the changed documents listed as changed files, and there should be no merge conflicts.  Submit the PR and wait for the CI system to pass before merging.
+
+While that's going, we can head back to the master branch, and make the changes to incorporate the 2.4 release docs into the latest doc version status by editing the conf.py file, as documented in [Document Versioning](https://projectacrn.github.io/latest/tutorials/docbuild.html#document-versioning).
+
+```
+cd ~/projectacrn/acrn-hypervisor/doc
+
+git checkout master
+git checkout -b add-v2.4-menu
+
+
+# edit the conf.py to add the v2.4 release docs to the menu choice after /latest/
+
+git add .
+git commit -s
+git push origin add-v2.4-menu
+
+make html
+make publish
+
+# head over to github and submit the PR to update the conf.py
+```
