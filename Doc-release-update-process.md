@@ -38,6 +38,14 @@ git checkout -b update-docs-2.4
 # and copy all the master working directory doc contents over the release candidate contents
 cp -r ~/acrn-master/* .
 
+# check for files that were deleted in the master branch but are still on the release_2.4 branch
+diff -rq doc ~/acrn-master/doc | grep "Only in doc"
+# or use this to actually delete them:     
+rm -rf `diff -rq doc ~/acrn-master/doc | tr -d "\:" | grep "Only in doc" | awk '{print $3 "/" $4}'`
+
+# something similar for the misc content, but we only want to look at .rst and .xsd files
+diff -rq misc ~/acrn-master/misc | egrep "(\.rst|\.xsd)" | grep "Only in misc"
+
 # do a "make html" here to verify CI doc build will work... and we can publish these as the 2.4 release docs
 cd doc
 make clean
