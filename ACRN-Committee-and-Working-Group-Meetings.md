@@ -18,18 +18,25 @@ We're still in the early stages of forming this TSC, so instead we invite you to
   - [Additional international phone numbers](https://zoom.us/u/FIKuliDv)
 * Meeting notes: [[ACRN-TCM-Meeting-Minutes]]
 
-Agenda and Archives:
+Agenda and Archives[Presentation and Video](https://drive.google.com/drive/u/2/folders/1_XTGu6re3BOQAjtPx636Mz1T5lOy2UWC):
 * WW04	'ACRN PCI based vUART introduction'	       Tao Yuhong	1/20/2021
 * WW13	'ACRN Real Time Enhancement Introduction'      Huang Yonghua	3/24/2021
 * WW17	'Enable ACRN on TGL NUC11'	               Liu Fuzhong	4/21/2021
 * WW21	'ACRN Memory Map Related Boot Issue Diagnosis' Sun Victor	5/19/2021
-
-
-Archives: [Presentation and Video](https://drive.google.com/drive/u/2/folders/1_XTGu6re3BOQAjtPx636Mz1T5lOy2UWC)
 * WW28	'Inter-VM communication Introduction (DM land)'	Liu, Yuan1	7/8/2020 
 * WW30	'PTM virtualization Introduction'               Wang, Qian	7/22/2020 
 * WW32	'TSN pass through Introduction'	                Wu, Binbin	8/5/2020
 * WW34	'Safety VM introduction'                        Mao Junjie	8/19/2020
 * WW36	'TCC feature introduction-split lock'	 Li Fei/Tao Yuhong	9/2/2020
 * WW38	'Inter-VM communication Introduction (DM land)'	Liu, Yuan1	9/16/2020
-* WW48	'GPIO/ISI pass through Introduction'	       Mao Junjie	11/25/2020
+* WW48	'GPIO/ISI pass through Introduction'	        Mao Junjie	11/25/2020
+
+* WW04	ACRN PCI based vUART introduction	        Tao Yuhong	1/20/2021 
+* WW13	ACRN Real-Time Enhancement Introduction	     Huang Yonghua	3/24/2021
+* WW17	Enable ACRN on TGL NUC11	               Liu Fuzhong	4/21/2021
+* WW21	ACRN Memory Layout Related Boot Issue Diagnosis	 Sun Victor	5/19/2021
+* WW30	ACRN Config Tool 2.0 Introduction	         Xie Nanlin	7/21/2021
+* WW34	ACRN RTVM  Performance of Sharing Storage	Cao Minggui	8/18/2021
+* WW39	ACRN Software SRAM Introduction	              Huang Yonghua	9/15/2021
+* WW43	ACRN Nested Virtualization Introduction	      Shen Fangfang	10/20/2021
+
