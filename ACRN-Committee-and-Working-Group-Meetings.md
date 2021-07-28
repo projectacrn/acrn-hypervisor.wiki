@@ -35,7 +35,7 @@ Agenda and Archives[Presentation and Video](https://drive.google.com/drive/u/2/f
 * WW13	ACRN Real-Time Enhancement Introduction	     Huang Yonghua	3/24/2021
 * WW17	Enable ACRN on TGL NUC11	               Liu Fuzhong	4/21/2021
 * WW21	ACRN Memory Layout Related Boot Issue Diagnosis	 Sun Victor	5/19/2021
-* WW30	ACRN Config Tool 2.0 Introduction	         Xie Nanlin	7/21/2021
+* WW31	ACRN Config Tool 2.0 Introduction	         Xie Nanlin	7/28/2021
 * WW34	ACRN RTVM  Performance of Sharing Storage	Cao Minggui	8/18/2021
 * WW39	ACRN Software SRAM Introduction	              Huang Yonghua	9/15/2021
 * WW43	ACRN Nested Virtualization Introduction	      Shen Fangfang	10/20/2021
