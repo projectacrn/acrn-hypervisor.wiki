@@ -22,6 +22,7 @@ cd ../misc
 mkdir ~/acrn-master/misc
 
 # the --parents option maintains the directory structure in the destination directory
+# Assumption is there are only .rst files of interest, no images
 cp --parents *.rst ~/acrn-master/misc
 cp --parents */*.rst ~/acrn-master/misc
 cp --parents */*/*.rst ~/acrn-master/misc
@@ -46,7 +47,8 @@ rm -rf `diff -rq doc ~/acrn-master/doc | tr -d "\:" | grep "Only in doc" | awk '
 # something similar for the misc content, but we only want to look at .rst and .xsd files
 diff -rq misc ~/acrn-master/misc | egrep "(\.rst|\.xsd)" | grep "Only in misc"
 
-# do a "make html" here to verify CI doc build will work... and we can publish these as the 2.6 release docs
+# do a "make html" here to verify CI doc build will work...
+# we can publish these as the 2.6 release docs if all's well
 cd doc
 make clean
 make DOC_TAG=release RELEASE=2.6 html 
@@ -60,6 +62,7 @@ git status
 
 git commit -s
 # in the commit message add "Tracked-On: #5692" to allow the .xsd file changes to get through CI checks
+# otherwise we'll get a CI error because there are non-doc changes
 
 git push origin update-docs-2.6
 ``` 
@@ -74,15 +77,17 @@ cd ~/projectacrn/acrn-hypervisor/doc
 git checkout master
 git checkout -b add-v2.6-menu
 
-
 # edit the conf.py to add the v2.6 release docs to the menu choice after /latest/
 
 git add .
 git commit -s
 git push origin add-v2.6-menu
 
+# then build and publish the /latest documents
 make html
 make publish
 
 # head over to github and submit the PR to update the conf.py
 ```
+And your done merging, building, and publishing the v2.6 documents, and rebuilding and
+publishing /latest to include a link to the v2.6 docs in the version menu.
