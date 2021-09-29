@@ -1,4 +1,6 @@
-The ACRN release process starts when the code is frozen on the candidate release branch, such as ``release_2.6``. Documentation changes continue on the master branch while developers are validating and testing the release candidate.  Once the release candidate branch is declared ready, we need to propagate all the documentation changes that were done on the master branch back into this release candidate branch as well.  In the past, doc changes were cherry-picked from the master branch to the release candidate branch, but for a while now we simplified this process (and reduced the chance of missing a documentation change) by essentially merging all the documentation changes made on the master branch since the release candidate branch was made.  We do this by making a working directory with content from the master branch, checking out the release candidate branch, and then copying that working directory content onto the checked-out release candidate to create a single pull-request with all the changes.  Here's the process:
+The ACRN release process starts when the code is frozen on the candidate release branch, such as ``release_2.6``. Documentation changes continue on the master branch while developers are validating and testing the release candidate.  Once the release candidate branch is declared ready, we need to propagate all the documentation changes that were done on the master branch back into this release candidate branch as well.  In the past, doc changes were cherry-picked one-by-one from the master branch to the release candidate branch, but for a while now we simplified this process (and reduced the chance of missing a documentation change) by essentially merging all the documentation changes made on the master branch since the release candidate branch was made.  We do this by making a working directory with content from the master branch, checking out the release candidate branch, and then copying that working directory content onto the checked-out release candidate to create a single pull-request with all the changes. The working assumption here is that all the doc changes done on master after the release branch was created are intended for master and the release branch and any doc changes not intended for both won't be merged onto master until after the release is made.
+
+Here's the process:
 
 ```
 # create a "master" working directory
@@ -22,12 +24,14 @@ cd ../misc
 mkdir ~/acrn-master/misc
 
 # the --parents option maintains the directory structure in the destination directory
-# Assumption is there are only .rst files of interest, no images
+# Assumption is there are only .rst files of interest, no images in the misc folders
 cp --parents *.rst ~/acrn-master/misc
 cp --parents */*.rst ~/acrn-master/misc
 cp --parents */*/*.rst ~/acrn-master/misc
 cp --parents */*/*/*.rst ~/acrn-master/misc
-# until the copy fails, then get the schema files that contain configuration option documentation
+cp --parents */*/*/*/*.rst ~/acrn-master/misc
+
+# until that last copy fails. Then get the schema files that contain configuration option documentation
 cp --parents config_tools/schema/*.xsd ~/acrn-master/misc
 
 cd ..
@@ -67,7 +71,9 @@ git commit -s
 git push origin update-docs-2.6
 ``` 
 
-From here, head over to https://github.com/projectacrn/acrn-hypervisor and create a PR, changing the base to be the ``release_2.6`` branch (not master).  You should see only the changed documents listed as changed files, and there should be no merge conflicts.  Submit the PR and wait for the CI system to pass before merging.
+From here, head over to https://github.com/projectacrn/acrn-hypervisor and create a PR, changing the base to be the ``release_2.6`` branch (not master).  You should see only the changed documents listed as changed files, and there should be no merge conflicts.  It's a good idea to walk through all the changes (or at least the changed files) to verify that no unintended doc changes snuck in.  You might find a doc change on master got included that wasn't intended for the release branch.
+
+Submit the PR and wait for the CI system to pass before merging.
 
 While that's going, we can head back to the master branch, and make the changes to incorporate the 2.6 release docs into the latest doc version status by editing the conf.py file, as documented in [Document Versioning](https://projectacrn.github.io/latest/tutorials/docbuild.html#document-versioning).
 
@@ -83,7 +89,7 @@ git add .
 git commit -s
 git push origin add-v2.6-menu
 
-# then build and publish the /latest documents
+# then build and publish the /latest documents (if the edit didn't cause an error)
 make html
 make publish
 
