@@ -2,7 +2,7 @@
 # Project ACRN™ wiki
 
 ![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/projectacrn/acrn-hypervisor?include_prereleases)
-![GitHub commits since latest release (by date)](https://img.shields.io/github/commits-since/projectacrn/acrn-hypervisor/v2.4)
+![GitHub commits since latest release (by date)](https://img.shields.io/github/commits-since/projectacrn/acrn-hypervisor/v2.6)
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/m/projectacrn/acrn-hypervisor)
 ![GitHub issues](https://img.shields.io/github/issues-raw/projectacrn/acrn-hypervisor)
 
