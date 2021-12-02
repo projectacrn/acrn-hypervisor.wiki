@@ -19,6 +19,9 @@ make clean
 # copy all the doc directory to our master working directory
 cp -r . ~/acrn-master/doc
 
+# copy any doc changes in the hypervisor root folder (e.g., CONTRIBUTING.rst)
+cp *.rst ~/acrn-master
+
 # and copy doc material from the misc directory too
 cd ../misc
 mkdir ~/acrn-master/misc
