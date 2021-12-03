@@ -1,9 +1,10 @@
 Committees and Working Groups provide technical leadership and direction for Project ACRN. You are welcome to follow along with the regular members of these groups in their weekly open meetings.
 
-## Technical Community Meetings
-The Technical Steering Committee (TSC) serves as the highest technical decision body for the project, with members chosen from involved project maintainers. This committee sets the technical direction for the project, defines milestone release features, and coordinates cross-community collaboration.  
+## Technical Steering Committee (TSC)
+The Technical Steering Committee (TSC) is responsible for all technical oversight of the open source Project. The voting members of the TSC will be those individuals named in the [CONTRIBUTING.rst](https://github.com/projectacrn/acrn-hypervisor/blob/master/CONTRIBUTING.rst) file. TSC meetings are open to the public and will be announced via the [acrn-tsc](https://lists.projectacrn.org/g/acrn-tsc) mailing list. The meeting minutes of those meetings will also be published via this mailing list.
 
-We're still in the early stages of forming this TSC, so instead we invite you to attend a monthly "Technical Community" meeting where we'll meet community members and talk about the ACRN project and plans.  As we explore community interest and involvement opportunities,  we'll (re)schedule these meetings at a time convenient to most attendees:
+## Technical Community Meetings
+The project also runs a monthly "Technical Community" meeting where community members get together and talk about the ACRN project and plans.  As we explore community interest and involvement opportunities,  we'll (re)schedule these meetings at a time convenient to most attendees:
 
 * Meets every 3rd Wednesday: 4PM-5PM (China-Shanghai)
 * Chairperson: Terry ZOU, [terry.zou@intel.com](mailto:terry.zou@intel.com) (Intel)
