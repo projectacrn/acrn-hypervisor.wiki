@@ -20,7 +20,7 @@ make clean
 cp -r . ~/acrn-master/doc
 
 # copy any doc changes in the hypervisor root folder (e.g., CONTRIBUTING.rst)
-cp *.rst ~/acrn-master
+cp ../*.rst ~/acrn-master
 
 # and copy doc material from the misc directory too
 cd ../misc
@@ -35,7 +35,10 @@ cp --parents */*/*/*.rst ~/acrn-master/misc
 cp --parents */*/*/*/*.rst ~/acrn-master/misc
 
 # until that last copy fails. Then get the schema files that contain configuration option documentation
-cp --parents config_tools/schema/*.xsd ~/acrn-master/misc
+# starting with v2.7 we no longer copy the .xsd files in this process.  Instead
+# any changes made after the release branch is created must be duplicated on master
+# and the release branch
+# cp --parents config_tools/schema/*.xsd ~/acrn-master/misc
 
 cd ..
 
