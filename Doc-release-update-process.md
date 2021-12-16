@@ -58,11 +58,11 @@ rm -rf `diff -rq doc ~/acrn-master/doc | tr -d "\:" | grep "Only in doc" | awk '
 diff -rq misc ~/acrn-master/misc | egrep "(\.rst|\.xsd)" | grep "Only in misc"
 
 # do a "make html" here to verify CI doc build will work...
-# we can publish these as the 2.7 release docs if all's well
+# we can't publish these until after we merge these changes to the release branch
+# so we'll get the right last-modified date
 cd doc
 make clean
 make DOC_TAG=release RELEASE=2.7 html 
-make DOC_TAG=release RELEASE=2.7 publish
 
 # add changed staged files, commit, and do the PR
 cd ..
@@ -79,9 +79,17 @@ git push origin update-docs-2.7
 
 From here, head over to https://github.com/projectacrn/acrn-hypervisor and create a PR, changing the base to be the ``release_2.7`` branch (not master).  You should see only the changed documents listed as changed files, and there should be no merge conflicts.  It's a good idea to walk through all the changes (or at least the changed files) to verify that no unintended doc changes snuck in.  You might find a doc change on master got included that wasn't intended for the release branch.
 
-Submit the PR and wait for the CI system to pass before merging.
+Submit the PR and wait for the CI system to pass before merging.  Once merged, we can pull the updated release_2.7 branch and publish the release documentation:
 
-While that's going, we can head back to the master branch, and make the changes to incorporate the 2.7 release docs into the latest doc version status by editing the conf.py file, as documented in [Document Versioning](https://projectacrn.github.io/latest/tutorials/docbuild.html#document-versioning).
+```
+git checkout upstream/release_2.7
+cd doc
+make clean
+make DOC_TAG=release RELEASE=2.7 html 
+make DOC_TAG=release RELEASE=2.7 publish
+```
+
+Now we can head back to the master branch, and make the changes to incorporate the 2.7 release docs into the latest doc version status by editing the conf.py file, as documented in [Document Versioning](https://projectacrn.github.io/latest/tutorials/docbuild.html#document-versioning).
 
 ```
 cd ~/projectacrn/acrn-hypervisor/doc
