@@ -3,7 +3,7 @@ You can add a milestone filter to further restrict what's shown, for example, [a
 
 We use the priority labels to identify the relative importance of these issues, as described here:
 
-## [priority: high](https://github.com/projectacrn/acrn-hypervisor/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+high%22) 
+## [priority: high docs](https://github.com/projectacrn/acrn-hypervisor/issues?q=is%3Aopen+is%3Aissue+label%3A%22area%3A+documentation%22%2C%22area%3A+DX%22%2C%22doc%3A+needed%22+label%3A%22priority%3A+high%22+) 
 Document is related to:
 * DX team focus area
 * Mandatory for a SW release 
@@ -20,9 +20,9 @@ The following docs must be inspected (and updated as needed) for every release:
 * [Release Notes](https://projectacrn.github.io/latest/release_notes/index.html)
 * [Supported Hardware](https://projectacrn.github.io/latest/reference/hardware.html)
  
-## [priority: medium](https://github.com/projectacrn/acrn-hypervisor/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+medium%22)  
+## [priority: medium docs](https://github.com/projectacrn/acrn-hypervisor/issues?q=is%3Aopen+is%3Aissue+label%3A%22area%3A+documentation%22%2C%22area%3A+DX%22%2C%22doc%3A+needed%22+label%3A%22priority%3A+medium%22+)  
 Document *could* be a customer support issue, such as a document that's obsolete or wrong but the estimated impact is not high and an update can be delayed given project priorities. We could also delete it if no update is appropriate.  These issues includes what we perceive or hear about as gaps in documentation that don't require a **priority: high** fix.
  
-## [priority: low](https://github.com/projectacrn/acrn-hypervisor/issues?q=is%3Aopen+is%3Aissue+label%3A%22priority%3A+low%22)  
+## [priority: low docs](https://github.com/projectacrn/acrn-hypervisor/issues?q=is%3Aopen+is%3Aissue+label%3A%22area%3A+documentation%22%2C%22area%3A+DX%22%2C%22doc%3A+needed%22+label%3A%22priority%3A+low%22+)  
 Document supports edge cases or we don’t expect customers to need it often (e.g., API/Doxygen documentation). Number of page views may be a useful tool for prioritizing such docs.
 
