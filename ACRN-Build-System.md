@@ -15,7 +15,7 @@ There are also lost of good thoughts (and code) in this Github ticket: [[RFC] Ad
 
 # Open questions
 
-* Should we look for a more advanced build system? A few exist today such as `autotool`, `cmake`, `meson, `ninja`, `west` and others that I am missing.
+* Should we look for a more advanced build system? A few exist today such as `autotool`, `cmake`, `meson`, `ninja`, `west` and others that I am missing.
 
 # References and Articles
 * [Recursive Make Considered Harmful](https://accu.org/journals/overload/14/71/miller_2004/)
