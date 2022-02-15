@@ -16,6 +16,10 @@ Evaluation criteria:​
 
 ## Proposal
 
+The current thinking is to show the scenario described in the picture below
+
+![ACRN-Sample-App](https://user-images.githubusercontent.com/2192801/154013912-6facce02-04b9-446f-a8e7-73eb99cd84c4.png)
+
 *Post-launched RTVM​*:
 - Based on Zephyr​
 - Uses `ivshmem` to communicate with other Post-launched User VM​
