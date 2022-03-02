@@ -14,7 +14,7 @@ Evaluation criteria:​
 * Demonstrate ACRN unique feature in delivering real-time VMs​
 * Expandable learnings: users can take the learnings and apply them to another ACRN application
 
-## Proposal
+## Proposal #1
 
 The current thinking is to show the scenario described in the picture below. There are two post-launched User VMs in this set-up, one Real-Time VM (aka RTVM) and one standard VM. A brief description of both User VMs is included immediately following the picture.
 
@@ -37,18 +37,38 @@ The current thinking is to show the scenario described in the picture below. The
     1. Alternative #1: Text-based visualization tool (if such thing exists)?
     2. Alternative #2: run the visualization tool in the Service VM directly
 
+## Proposal #2
+
+![ACRN-Sample-App-2](https://user-images.githubusercontent.com/2192801/156322749-edd37b7a-77a5-460e-8cf0-dc30246e8b12.png)
+
+
+1. Post-launched RTVM​
+  - Based on Ubuntu (20.04)
+  - Kernel with `PREEMPT_RT` patch
+  - Uses `ivshmem` to communicate with other Post-launched User VM​
+  - Runs `cyclictestc​ and a shell
+    - Can be run on standard `shared.xml` scenario
+2. Post-launched User VM​
+  - Based on Ubuntu​
+  - Collects performance data (cyclictest) from RTVM over `ivshmem`
+  - Runs Visualization UI​
+  - Visualization tool (UI): could be web-based, *but* need to make sure the graphical environment is available to the User VM​.
+    1. Alternative #1: Text-based visualization tool (if such thing exists)?
+    2. Alternative #2: run the visualization tool in the Service VM directly
+
 ## Opens
 
 There are some open questions that we need to evaluate and consider:
 * Do we prefer to also include steps for the user to modify the scenario? The current thinking (i.e. @gvancuts personal thoughts ;-)) is to use the existing `shared.xml` scenario so as to not force the user to re-configure, re-build and re-install ACRN as he's just done that.
 * Could we provide a complete virtual disk image for the Ubuntu-based User VM?
+* Same question for the Ubuntu RTVM?
 * Where do we host the Zephyr application (Cyclictest + shell) that we will use?
 
 ### Zephyr
 Are those components available today:
-1. Shell
-2. `ivshmem`
-3. Cyclictest
+1. Shell - *Yes*
+2. `ivshmem` - *Yes*
+3. Cyclictest - ***No***
 
 
 ## Glossary
