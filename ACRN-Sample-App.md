@@ -46,7 +46,7 @@ The current thinking is to show the scenario described in the picture below. The
   - Based on Ubuntu (20.04)
   - Kernel with `PREEMPT_RT` patch
   - Uses `ivshmem` to communicate with other Post-launched User VM​
-  - Runs `cyclictestc​ and a shell
+  - Runs `cyclictest`​ and a shell
     - Can be run on standard `shared.xml` scenario
 2. Post-launched User VM​
   - Based on Ubuntu​
