@@ -11,6 +11,7 @@ Document is related to:
 * New feature in the release 
  
 The following docs must be inspected (and updated as needed) for every release:
+
 * [Getting Started Guide](https://projectacrn.github.io/latest/getting-started/getting-started.html) (this is the main one, not RTVM, hybrid, and partitioned Getting Started Guides)
 * [What Is ACRN Introduction](https://projectacrn.github.io/latest/introduction/index.html)
 * [Configuration and Development Overview](https://projectacrn.github.io/latest/getting-started/overview_dev.html)
@@ -19,6 +20,7 @@ The following docs must be inspected (and updated as needed) for every release:
 * [Board Inspector Tool](https://projectacrn.github.io/latest/tutorials/board_inspector_tool.html)
 * Future sample app documentation (e.g., RTVM+HMI scenario)
 * [Release Notes](https://projectacrn.github.io/latest/release_notes/index.html)
+* [Security Advisory](https://projectacrn.github.io/latest/asa.html)
 * [Supported Hardware](https://projectacrn.github.io/latest/reference/hardware.html)
  
 ## [priority: medium docs](https://github.com/projectacrn/acrn-hypervisor/issues?q=is%3Aopen+is%3Aissue+label%3A%22area%3A+documentation%22%2C%22area%3A+DX%22%2C%22doc%3A+needed%22+label%3A%22priority%3A+medium%22+)  
