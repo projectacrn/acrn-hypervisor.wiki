@@ -5,7 +5,7 @@ Here's the process:
 ```
 # define the release number and branch name for the PR
 rel=3.0
-relname=3.0e
+relname=3.0f
 
 
 # create a "master" working directory
