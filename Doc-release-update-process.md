@@ -3,8 +3,10 @@ The ACRN release process starts when the code is frozen on the candidate release
 Here's the process:
 
 ```
-# define the release number
-rel=2.8
+# define the release number and branch name for the PR
+rel=3.0
+relname=3.0e
+
 
 # create a "master" working directory
 rm -rf ~/acrn-master && mkdir ~/acrn-master
@@ -47,7 +49,7 @@ cd ..
 
 # get the release candidate doc contents and make a branch for updating
 git checkout upstream/release_$rel
-git checkout -b update-docs-$rel
+git checkout -b update-docs-$relname
 
 # and copy all the master working directory doc contents over the release candidate contents
 cp -r ~/acrn-master/* .
@@ -79,7 +81,7 @@ git commit -s
 # otherwise we'll get a CI error because there are non-doc changes. As of release 2.7, we no longer
 # copy over .xsd file changes as part of the doc build, so this Tracked-On is no longer needed.
 
-git push origin update-docs-$rel
+git push origin update-docs-$relname
 ``` 
 
 From here, head over to https://github.com/projectacrn/acrn-hypervisor and create a PR, changing the base to be the ``release_$rel`` branch (not master).  You should see only the changed documents listed as changed files, and there should be no merge conflicts.  It's a good idea to walk through all the changes (or at least the changed files) to verify that no unintended doc changes snuck in.  You might find a doc change on master got included that wasn't intended for the release branch.
