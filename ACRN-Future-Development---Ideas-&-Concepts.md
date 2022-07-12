@@ -21,6 +21,8 @@ Other areas that are of interest (some captured via the mailing list) include:
 | Support for PCI Serial Port card | | |
 | Support for USB Serial Port | | Likely not a good idea as it would mean adding a USB stack to the hypervisor which would impact the total LOC |
 | Decision tree for selecting a HW platform | | |
+| Implement basic framebuffer (FB) | | This would allow users to see the output from the ACRN hypervisor during its boot process (in addition to what can be seen over the serial port). Having a full-fledge ACRN shell available on the monitor would also require implementation of a keyboard/mouse set of drivers |
+| Update `virtio-gpio` implementation to match the upstream version (Linux kernel) | | |
 
 # What's next
 You have seen a topic you are interested in, or you have a different idea... so you wonder: what do I do now?
