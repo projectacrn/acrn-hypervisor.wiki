@@ -5,8 +5,6 @@ Here's the process:
 ```
 # define the release number and branch name for the PR
 rel=3.0
-relname=3.0f
-
 
 # create a "master" working directory
 rm -rf ~/acrn-master && mkdir ~/acrn-master
@@ -49,10 +47,12 @@ cd ..
 
 # get the release candidate doc contents and make a branch for updating
 git checkout upstream/release_$rel
-git checkout -b update-docs-$relname
+git checkout -b update-docs-$rel
 
 # and copy all the master working directory doc contents over the release candidate contents
 cp -r ~/acrn-master/* .
+
+#---------------------------------------------
 
 # check for files that were deleted in the master branch but are still on the release_$rel branch
 diff -rq doc ~/acrn-master/doc | grep "Only in doc"
@@ -81,12 +81,12 @@ git commit -s
 # otherwise we'll get a CI error because there are non-doc changes. As of release 2.7, we no longer
 # copy over .xsd file changes as part of the doc build, so this Tracked-On is no longer needed.
 
-git push origin update-docs-$relname
+git push origin update-docs-$rel
 ``` 
 
 From here, head over to https://github.com/projectacrn/acrn-hypervisor and create a PR, changing the base to be the ``release_$rel`` branch (not master).  You should see only the changed documents listed as changed files, and there should be no merge conflicts.  It's a good idea to walk through all the changes (or at least the changed files) to verify that no unintended doc changes snuck in.  You might find a doc change on master got included that wasn't intended for the release branch.
 
-Submit the PR and wait for the CI system to pass before merging.  Once merged, we can pull the updated release_2.7 branch and publish the release documentation:
+Submit the PR and wait for the CI system to pass before merging.  Once merged, we can pull the updated release_$rel branch and publish the release documentation:
 
 ```
 git checkout upstream/release_$rel
