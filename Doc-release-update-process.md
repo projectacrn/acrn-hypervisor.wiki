@@ -3,8 +3,11 @@ The ACRN release process starts when the code is frozen on the candidate release
 Here's the process:
 
 ```
-# define the release number and branch name for the PR
-rel=3.0
+# define the release number and branch name for the PR (normally they'd be the same value,
+# but if you run these steps more than once for a release, you'll want a new branch name
+# for subsequent runs, so change that relbranch name here  (e.g., 3.1a for the second run)
+rel=3.1
+relbranch=3.1
 
 # create a "master" working directory
 rm -rf ~/acrn-master && mkdir ~/acrn-master
@@ -47,12 +50,12 @@ cd ..
 
 # get the release candidate doc contents and make a branch for updating
 git checkout upstream/release_$rel
-git checkout -b update-docs-$rel
+git checkout -b update-docs-$relbranch
 
 # and copy all the master working directory doc contents over the release candidate contents
 cp -r ~/acrn-master/* .
 
-#---------------------------------------------
+#-------PAUSE HERE--------------------------------------
 
 # check for files that were deleted in the master branch but are still on the release_$rel branch
 diff -rq doc ~/acrn-master/doc | grep "Only in doc"
@@ -81,7 +84,7 @@ git commit -s
 # otherwise we'll get a CI error because there are non-doc changes. As of release 2.7, we no longer
 # copy over .xsd file changes as part of the doc build, so this Tracked-On is no longer needed.
 
-git push origin update-docs-$rel
+git push origin update-docs-$relbranch
 ``` 
 
 From here, head over to https://github.com/projectacrn/acrn-hypervisor and create a PR, changing the base to be the ``release_$rel`` branch (not master).  You should see only the changed documents listed as changed files, and there should be no merge conflicts.  It's a good idea to walk through all the changes (or at least the changed files) to verify that no unintended doc changes snuck in.  You might find a doc change on master got included that wasn't intended for the release branch.
