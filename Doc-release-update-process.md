@@ -5,8 +5,8 @@ In the past, doc changes were cherry-picked one-by-one from the master branch to
 Assumptions: 
 
 * the cloned acrn-hypervisor repo is in ~/acrn-project/acrn-hypervisor
-* origin points to a cloned personal git repo 
-* upstream points to the projectacrn/acrn-hypervisor.git repo
+* **origin** points to a cloned personal git repo 
+* **upstream** points to the projectacrn/acrn-hypervisor.git repo
 
 ```
 ~/projectacrn/acrn-hypervisor/doc$ git remote -v
