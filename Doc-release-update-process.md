@@ -4,10 +4,11 @@ In the past, doc changes were cherry-picked one-by-one from the master branch to
 
 Assumptions: 
 
+* follow the [Doc Build](https://projectacrn.github.io/latest/tutorials/docbuild.html) instructions to set up required directories and tools
 * the cloned acrn-hypervisor repo is in ~/acrn-project/acrn-hypervisor
 * **origin** points to a cloned personal git repo 
 * **upstream** points to the projectacrn/acrn-hypervisor.git repo
-* follow the [Doc Build](https://projectacrn.github.io/latest/tutorials/docbuild.html) instructions to set up required directories and tools
+
 
 ```
 ~/projectacrn/acrn-hypervisor/doc$ git remote -v
